@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+
+body {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+    width: auto;
+    background-image: url("17455.jpg");
+    background-size: cover;
+    background-position:0dvh;
+    gap:3rem;
+    border:1px solid blue;
+    padding: 3rem;
+}
+
+#image {
+    height:2rem;
+    width:2rem;
+}
+
+.container {
+    background-color:rgb(241, 204, 19);
+    padding:2rem;
+    border-radius: 0.5rem;
+    min-height:45vh;
+    width:40vh;
+    border:2px solid rgb(89, 19, 241);
+    box-shadow: 0 0 5px rgb(89, 19, 241);
+  
+}
+
+.form {
+    margin:2rem 0 1rem 0;
+    display: flex;
+}
+
+form select,button,input {
+    width:100%;
+    padding:0.5rem;
+    border: none;
+    outline: none;
+    border-radius: 0.5em;
+}
+
+form input {
+    border:1px solid rgb(19, 241, 93);
+    padding-left:0.5rem;
+    font-size:medium;
+    color:black;
+    box-shadow: 0 0 3px rgb(19, 241, 93);
+}
+
+.dropdown {
+    display:flex;
+    margin-top:2rem;
+    align-items: center;
+    justify-content: space-between;
+   
+}
+
+#image {
+    margin-right:3rem;
+    margin-left:2rem;
+}
+.select-container img {
+    max-width:3rem;
+}
+
+.select-container {
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    
+    width:5rem;
+    border-radius:0.5rem;
+    
+   
+}
+.select-container select{
+     border:1px solid rgb(19, 241, 93);
+    box-shadow: 0 0 3px rgb(19, 241, 93);
+    font-size: small;
+    width:min-content;
+    cursor:pointer;
+
+}
+
+.msg {
+    margin:2rem 0 2rem 0;
+    border:1px solid blue;
+    box-shadow: 0 0 3px rgb(195, 0, 255);
+}
+ 
+button {
+    height:3rem;
+    border:1px solid rgb(178, 19, 241);
+    box-shadow: rgb(130, 19, 241) 0px 0px 3px;
+    background-color: rgb(126, 42, 165);
+    color:aliceblue;
+    font-size:large;
+    cursor:pointer;
+}
+
+h1 {
+    position: absolute;
+    top: 5rem;
+    font-size: 5rem;
+    padding-bottom: 3rem;
+    color:rgb(137, 19, 241)
+}
